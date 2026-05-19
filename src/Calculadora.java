@@ -12,4 +12,7 @@ public class Calculadora {
     public double suma(){
         return num1 + num2;
     }
+    public double restar(){
+        return num1 - num2;
+    }
 }
