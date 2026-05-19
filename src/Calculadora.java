@@ -12,4 +12,8 @@ public class Calculadora {
     public double suma(){
         return num1 + num2;
     }
+
+    public double multiplicacion(){
+        return num1 * num2;
+    }
 }
